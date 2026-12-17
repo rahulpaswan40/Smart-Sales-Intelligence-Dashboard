@@ -1,0 +1,43 @@
+============================================================
+  SALES ANALYTICS - KEY INSIGHTS
+============================================================
+
+Total revenue      : 2,296,919
+Total profit       : 286,409
+Overall margin     : 12.5%
+Q4 revenue share   : 38.2%
+
+Revenue & margin by category:
+                  revenue    profit  margin
+category                                   
+Technology       836154.0  145455.0    17.0
+Furniture        741718.0   18463.0     2.0
+Office Supplies  719047.0  122491.0    17.0
+
+Profit margin by discount band:
+discount_band
+No Discount         34.0
+Low (1-10%)         15.6
+Medium (11-20%)     17.5
+High (21-30%)      -11.6
+Very High (>30%)   -91.5
+
+Effective profit margin by region:
+region
+West       14.9
+East       13.5
+South      11.9
+Central     7.9
+
+Top 10 customers by revenue:
+customer_name
+Sean Miller           25043.0
+Tamara Chand          19052.0
+Raymond Buch          15117.0
+Tom Ashbrook          14596.0
+Adrian Barton         14474.0
+Ken Lonsdale          14175.0
+Sanjit Chand          14142.0
+Hunter Lopez          12873.0
+Sanjit Engle          12209.0
+Christopher Conant    12129.0

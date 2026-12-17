@@ -1,0 +1,584 @@
+geo_id,region,city,order_count
+GEO-001,Central,Aberdeen,1
+GEO-002,Central,Abilene,1
+GEO-003,Central,Allen,4
+GEO-004,Central,Amarillo,10
+GEO-005,Central,Ann Arbor,5
+GEO-006,Central,Apple Valley,2
+GEO-007,Central,Appleton,2
+GEO-008,Central,Arlington,28
+GEO-009,Central,Arlington Heights,1
+GEO-010,Central,Aurora,34
+GEO-011,Central,Austin,39
+GEO-012,Central,Baytown,1
+GEO-013,Central,Beaumont,5
+GEO-014,Central,Bedford,5
+GEO-015,Central,Bloomington,15
+GEO-016,Central,Bolingbrook,6
+GEO-017,Central,Broken Arrow,5
+GEO-018,Central,Brownsville,7
+GEO-019,Central,Bryan,6
+GEO-020,Central,Buffalo Grove,2
+GEO-021,Central,Burlington,3
+GEO-022,Central,Canton,3
+GEO-023,Central,Carol Stream,5
+GEO-024,Central,Carrollton,15
+GEO-025,Central,Cedar Hill,2
+GEO-026,Central,Cedar Rapids,1
+GEO-027,Central,Champaign,1
+GEO-028,Central,Chicago,314
+GEO-029,Central,College Station,3
+GEO-030,Central,Columbia,10
+GEO-031,Central,Columbus,34
+GEO-032,Central,Conroe,1
+GEO-033,Central,Coon Rapids,2
+GEO-034,Central,Coppell,4
+GEO-035,Central,Corpus Christi,8
+GEO-036,Central,Cottage Grove,2
+GEO-037,Central,Dallas,157
+GEO-038,Central,Danville,1
+GEO-039,Central,Dearborn,5
+GEO-040,Central,Dearborn Heights,6
+GEO-041,Central,Decatur,22
+GEO-042,Central,Deer Park,1
+GEO-043,Central,Des Moines,12
+GEO-044,Central,Des Plaines,6
+GEO-045,Central,Detroit,115
+GEO-046,Central,Dubuque,3
+GEO-047,Central,Eagan,8
+GEO-048,Central,Eau Claire,6
+GEO-049,Central,Edinburg,3
+GEO-050,Central,Edmond,2
+GEO-051,Central,El Paso,19
+GEO-052,Central,Elkhart,2
+GEO-053,Central,Elmhurst,4
+GEO-054,Central,Evanston,4
+GEO-055,Central,Fargo,7
+GEO-056,Central,Fort Worth,27
+GEO-057,Central,Frankfort,2
+GEO-058,Central,Franklin,9
+GEO-059,Central,Freeport,4
+GEO-060,Central,Fremont,8
+GEO-061,Central,Frisco,2
+GEO-062,Central,Garden City,5
+GEO-063,Central,Garland,4
+GEO-064,Central,Gladstone,2
+GEO-065,Central,Glenview,1
+GEO-066,Central,Grand Island,1
+GEO-067,Central,Grand Prairie,13
+GEO-068,Central,Grand Rapids,7
+GEO-069,Central,Grapevine,2
+GEO-070,Central,Green Bay,4
+GEO-071,Central,Greenwood,4
+GEO-072,Central,Haltom City,4
+GEO-073,Central,Harlingen,5
+GEO-074,Central,Highland Park,7
+GEO-075,Central,Holland,3
+GEO-076,Central,Houston,377
+GEO-077,Central,Huntsville,26
+GEO-078,Central,Independence,2
+GEO-079,Central,Indianapolis,23
+GEO-080,Central,Iowa City,1
+GEO-081,Central,Irving,8
+GEO-082,Central,Jackson,38
+GEO-083,Central,Jefferson City,1
+GEO-084,Central,Keller,1
+GEO-085,Central,Kenosha,9
+GEO-086,Central,Kirkwood,2
+GEO-087,Central,La Crosse,5
+GEO-088,Central,La Porte,10
+GEO-089,Central,Lafayette,12
+GEO-090,Central,Lakeville,15
+GEO-091,Central,Lansing,8
+GEO-092,Central,Laredo,13
+GEO-093,Central,Lawrence,11
+GEO-094,Central,Lawton,4
+GEO-095,Central,League City,6
+GEO-096,Central,Lincoln Park,3
+GEO-097,Central,Lubbock,6
+GEO-098,Central,Madison,10
+GEO-099,Central,Manhattan,1
+GEO-100,Central,Mansfield,2
+GEO-101,Central,Maple Grove,4
+GEO-102,Central,Marion,6
+GEO-103,Central,Mcallen,19
+GEO-104,Central,Mesquite,5
+GEO-105,Central,Midland,12
+GEO-106,Central,Milwaukee,45
+GEO-107,Central,Minneapolis,23
+GEO-108,Central,Mishawaka,2
+GEO-109,Central,Missouri City,1
+GEO-110,Central,Moorhead,2
+GEO-111,Central,Mount Pleasant,1
+GEO-112,Central,Muskogee,4
+GEO-113,Central,Naperville,8
+GEO-114,Central,New Albany,4
+GEO-115,Central,New Castle,2
+GEO-116,Central,Noblesville,4
+GEO-117,Central,Norfolk,1
+GEO-118,Central,Normal,1
+GEO-119,Central,Norman,2
+GEO-120,Central,Oak Park,3
+GEO-121,Central,Odessa,5
+GEO-122,Central,Oklahoma City,23
+GEO-123,Central,Olathe,5
+GEO-124,Central,Omaha,28
+GEO-125,Central,Orland Park,1
+GEO-126,Central,Oswego,3
+GEO-127,Central,Overland Park,6
+GEO-128,Central,Palatine,1
+GEO-129,Central,Park Ridge,3
+GEO-130,Central,Pasadena,17
+GEO-131,Central,Pearland,3
+GEO-132,Central,Peoria,7
+GEO-133,Central,Pharr,4
+GEO-134,Central,Plano,15
+GEO-135,Central,Port Arthur,6
+GEO-136,Central,Portage,1
+GEO-137,Central,Quincy,9
+GEO-138,Central,Rapid City,2
+GEO-139,Central,Richardson,2
+GEO-140,Central,Richmond,29
+GEO-141,Central,Rochester,17
+GEO-142,Central,Rochester Hills,1
+GEO-143,Central,Rockford,11
+GEO-144,Central,Romeoville,1
+GEO-145,Central,Roseville,12
+GEO-146,Central,Round Rock,7
+GEO-147,Central,Royal Oak,2
+GEO-148,Central,Saginaw,6
+GEO-149,Central,Saint Charles,10
+GEO-150,Central,Saint Cloud,3
+GEO-151,Central,Saint Louis,5
+GEO-152,Central,Saint Paul,2
+GEO-153,Central,Saint Peters,1
+GEO-154,Central,San Angelo,4
+GEO-155,Central,San Antonio,59
+GEO-156,Central,San Marcos,4
+GEO-157,Central,Sheboygan,4
+GEO-158,Central,Sioux Falls,9
+GEO-159,Central,Skokie,11
+GEO-160,Central,South Bend,6
+GEO-161,Central,Springfield,39
+GEO-162,Central,Sterling Heights,3
+GEO-163,Central,Superior,9
+GEO-164,Central,Taylor,3
+GEO-165,Central,Texas City,3
+GEO-166,Central,The Colony,3
+GEO-167,Central,Tinley Park,1
+GEO-168,Central,Trenton,13
+GEO-169,Central,Tulsa,26
+GEO-170,Central,Tyler,5
+GEO-171,Central,Urbandale,3
+GEO-172,Central,Waco,6
+GEO-173,Central,Waterloo,1
+GEO-174,Central,Waukesha,1
+GEO-175,Central,Wausau,4
+GEO-176,Central,West Allis,2
+GEO-177,Central,Westland,13
+GEO-178,Central,Wheeling,3
+GEO-179,Central,Wichita,7
+GEO-180,Central,Woodbury,3
+GEO-181,Central,Woodstock,3
+GEO-182,East,Akron,21
+GEO-183,East,Allentown,7
+GEO-184,East,Altoona,2
+GEO-185,East,Andover,4
+GEO-186,East,Atlantic City,1
+GEO-187,East,Auburn,17
+GEO-188,East,Baltimore,43
+GEO-189,East,Bangor,5
+GEO-190,East,Bayonne,3
+GEO-191,East,Belleville,10
+GEO-192,East,Bethlehem,5
+GEO-193,East,Beverly,3
+GEO-194,East,Bowling Green,8
+GEO-195,East,Bridgeton,2
+GEO-196,East,Bristol,8
+GEO-197,East,Buffalo,10
+GEO-198,East,Burlington,11
+GEO-199,East,Cambridge,6
+GEO-200,East,Chester,16
+GEO-201,East,Cincinnati,17
+GEO-202,East,Cleveland,42
+GEO-203,East,Clifton,2
+GEO-204,East,Clinton,29
+GEO-205,East,Columbia,23
+GEO-206,East,Columbus,119
+GEO-207,East,Concord,15
+GEO-208,East,Cranston,16
+GEO-209,East,Cuyahoga Falls,3
+GEO-210,East,Danbury,1
+GEO-211,East,Dover,19
+GEO-212,East,Dublin,13
+GEO-213,East,East Orange,5
+GEO-214,East,Elyria,1
+GEO-215,East,Everett,21
+GEO-216,East,Fairfield,36
+GEO-217,East,Franklin,17
+GEO-218,East,Freeport,6
+GEO-219,East,Gaithersburg,2
+GEO-220,East,Grove City,2
+GEO-221,East,Hackensack,6
+GEO-222,East,Hagerstown,1
+GEO-223,East,Hamilton,4
+GEO-224,East,Hempstead,11
+GEO-225,East,Holyoke,1
+GEO-226,East,Jamestown,2
+GEO-227,East,Kent,5
+GEO-228,East,Lakewood,41
+GEO-229,East,Lancaster,41
+GEO-230,East,Laurel,2
+GEO-231,East,Lawrence,33
+GEO-232,East,Leominster,6
+GEO-233,East,Lewiston,3
+GEO-234,East,Linden,1
+GEO-235,East,Lindenhurst,1
+GEO-236,East,Long Beach,34
+GEO-237,East,Lorain,9
+GEO-238,East,Lowell,16
+GEO-239,East,Malden,3
+GEO-240,East,Manchester,11
+GEO-241,East,Marion,14
+GEO-242,East,Marlborough,2
+GEO-243,East,Mason,3
+GEO-244,East,Medina,9
+GEO-245,East,Mentor,6
+GEO-246,East,Meriden,11
+GEO-247,East,Middletown,9
+GEO-248,East,Milford,6
+GEO-249,East,Morristown,7
+GEO-250,East,Mount Vernon,8
+GEO-251,East,Nashua,2
+GEO-252,East,New Bedford,5
+GEO-253,East,New Brunswick,2
+GEO-254,East,New Rochelle,9
+GEO-255,East,New York City,915
+GEO-256,East,Newark,95
+GEO-257,East,Niagara Falls,3
+GEO-258,East,Norwich,4
+GEO-259,East,Oceanside,22
+GEO-260,East,Orange,6
+GEO-261,East,Parma,10
+GEO-262,East,Passaic,6
+GEO-263,East,Paterson,20
+GEO-264,East,Perth Amboy,8
+GEO-265,East,Philadelphia,537
+GEO-266,East,Plainfield,13
+GEO-267,East,Providence,31
+GEO-268,East,Quincy,11
+GEO-269,East,Reading,5
+GEO-270,East,Revere,7
+GEO-271,East,Rochester,36
+GEO-272,East,Rockville,5
+GEO-273,East,Rome,6
+GEO-274,East,Shelton,2
+GEO-275,East,Springfield,36
+GEO-276,East,Toledo,32
+GEO-277,East,Troy,29
+GEO-278,East,Utica,8
+GEO-279,East,Vineland,8
+GEO-280,East,Warwick,5
+GEO-281,East,Washington,10
+GEO-282,East,Waterbury,11
+GEO-283,East,Watertown,10
+GEO-284,East,Westfield,6
+GEO-285,East,Wheeling,4
+GEO-286,East,Wilmington,27
+GEO-287,East,Woonsocket,4
+GEO-288,East,Yonkers,15
+GEO-289,East,York,5
+GEO-290,South,Alexandria,16
+GEO-291,South,Apopka,7
+GEO-292,South,Arlington,32
+GEO-293,South,Asheville,7
+GEO-294,South,Athens,8
+GEO-295,South,Atlanta,39
+GEO-296,South,Auburn,6
+GEO-297,South,Bartlett,1
+GEO-298,South,Boca Raton,3
+GEO-299,South,Bossier City,6
+GEO-300,South,Bowling Green,2
+GEO-301,South,Boynton Beach,10
+GEO-302,South,Bristol,5
+GEO-303,South,Burlington,11
+GEO-304,South,Cary,6
+GEO-305,South,Chapel Hill,1
+GEO-306,South,Charlotte,52
+GEO-307,South,Charlottesville,2
+GEO-308,South,Chattanooga,10
+GEO-309,South,Chesapeake,18
+GEO-310,South,Clarksville,7
+GEO-311,South,Columbia,48
+GEO-312,South,Columbus,68
+GEO-313,South,Concord,8
+GEO-314,South,Conway,1
+GEO-315,South,Coral Gables,2
+GEO-316,South,Coral Springs,8
+GEO-317,South,Daytona Beach,4
+GEO-318,South,Decatur,13
+GEO-319,South,Delray Beach,3
+GEO-320,South,Deltona,5
+GEO-321,South,Durham,9
+GEO-322,South,East Point,3
+GEO-323,South,Fayetteville,41
+GEO-324,South,Florence,21
+GEO-325,South,Fort Lauderdale,15
+GEO-326,South,Franklin,11
+GEO-327,South,Gastonia,4
+GEO-328,South,Georgetown,8
+GEO-329,South,Goldsboro,1
+GEO-330,South,Greensboro,13
+GEO-331,South,Greenville,9
+GEO-332,South,Gulfport,3
+GEO-333,South,Hampton,11
+GEO-334,South,Harrisonburg,7
+GEO-335,South,Hattiesburg,9
+GEO-336,South,Henderson,48
+GEO-337,South,Hendersonville,5
+GEO-338,South,Hialeah,18
+GEO-339,South,Hickory,2
+GEO-340,South,Hollywood,11
+GEO-341,South,Homestead,3
+GEO-342,South,Hoover,4
+GEO-343,South,Hot Springs,4
+GEO-344,South,Huntsville,10
+GEO-345,South,Jackson,44
+GEO-346,South,Jacksonville,125
+GEO-347,South,Johnson City,12
+GEO-348,South,Jonesboro,11
+GEO-349,South,Jupiter,1
+GEO-350,South,Kenner,2
+GEO-351,South,Kissimmee,1
+GEO-352,South,Knoxville,24
+GEO-353,South,Lafayette,19
+GEO-354,South,Lake Charles,3
+GEO-355,South,Lakeland,22
+GEO-356,South,Lebanon,3
+GEO-357,South,Little Rock,24
+GEO-358,South,Louisville,33
+GEO-359,South,Macon,6
+GEO-360,South,Margate,1
+GEO-361,South,Marietta,7
+GEO-362,South,Melbourne,1
+GEO-363,South,Memphis,30
+GEO-364,South,Miami,57
+GEO-365,South,Miramar,8
+GEO-366,South,Mobile,11
+GEO-367,South,Monroe,21
+GEO-368,South,Montgomery,10
+GEO-369,South,Mount Pleasant,1
+GEO-370,South,Murfreesboro,11
+GEO-371,South,Murray,2
+GEO-372,South,Nashville,29
+GEO-373,South,Newport News,12
+GEO-374,South,North Charleston,2
+GEO-375,South,North Miami,2
+GEO-376,South,Orlando,11
+GEO-377,South,Ormond Beach,1
+GEO-378,South,Owensboro,2
+GEO-379,South,Palm Coast,5
+GEO-380,South,Pembroke Pines,14
+GEO-381,South,Pensacola,1
+GEO-382,South,Pine Bluff,2
+GEO-383,South,Plantation,11
+GEO-384,South,Pompano Beach,3
+GEO-385,South,Port Orange,1
+GEO-386,South,Port Saint Lucie,3
+GEO-387,South,Raleigh,22
+GEO-388,South,Richmond,61
+GEO-389,South,Rock Hill,1
+GEO-390,South,Rogers,1
+GEO-391,South,Roswell,18
+GEO-392,South,Saint Petersburg,14
+GEO-393,South,Salem,13
+GEO-394,South,Sandy Springs,14
+GEO-395,South,Sanford,2
+GEO-396,South,Smyrna,24
+GEO-397,South,Southaven,7
+GEO-398,South,Springdale,1
+GEO-399,South,Springfield,50
+GEO-400,South,Suffolk,10
+GEO-401,South,Summerville,2
+GEO-402,South,Tallahassee,17
+GEO-403,South,Tamarac,4
+GEO-404,South,Tampa,36
+GEO-405,South,Texarkana,2
+GEO-406,South,Thomasville,3
+GEO-407,South,Tuscaloosa,2
+GEO-408,South,Virginia Beach,16
+GEO-409,South,Warner Robins,2
+GEO-410,South,Waynesboro,10
+GEO-411,South,West Palm Beach,3
+GEO-412,South,Wilmington,9
+GEO-413,South,Wilson,6
+GEO-414,South,Woodstock,2
+GEO-415,West,Albuquerque,14
+GEO-416,West,Anaheim,27
+GEO-417,West,Antioch,1
+GEO-418,West,Apple Valley,7
+GEO-419,West,Arvada,4
+GEO-420,West,Auburn,1
+GEO-421,West,Aurora,34
+GEO-422,West,Avondale,6
+GEO-423,West,Bakersfield,16
+GEO-424,West,Bellevue,6
+GEO-425,West,Bellingham,3
+GEO-426,West,Billings,1
+GEO-427,West,Boise,4
+GEO-428,West,Bozeman,2
+GEO-429,West,Brentwood,16
+GEO-430,West,Broomfield,5
+GEO-431,West,Bullhead City,2
+GEO-432,West,Burbank,3
+GEO-433,West,Caldwell,3
+GEO-434,West,Camarillo,5
+GEO-435,West,Carlsbad,11
+GEO-436,West,Chandler,7
+GEO-437,West,Cheyenne,1
+GEO-438,West,Chico,11
+GEO-439,West,Chula Vista,3
+GEO-440,West,Citrus Heights,1
+GEO-441,West,Clovis,2
+GEO-442,West,Coachella,2
+GEO-443,West,Colorado Springs,25
+GEO-444,West,Commerce City,1
+GEO-445,West,Concord,8
+GEO-446,West,Costa Mesa,11
+GEO-447,West,Covington,4
+GEO-448,West,Danville,6
+GEO-449,West,Davis,1
+GEO-450,West,Denver,44
+GEO-451,West,Des Moines,7
+GEO-452,West,Draper,3
+GEO-453,West,Dublin,1
+GEO-454,West,Edmonds,14
+GEO-455,West,El Cajon,2
+GEO-456,West,Encinitas,5
+GEO-457,West,Englewood,2
+GEO-458,West,Escondido,3
+GEO-459,West,Eugene,6
+GEO-460,West,Everett,1
+GEO-461,West,Fairfield,9
+GEO-462,West,Farmington,3
+GEO-463,West,Fort Collins,7
+GEO-464,West,Fresno,26
+GEO-465,West,Gilbert,15
+GEO-466,West,Glendale,23
+GEO-467,West,Great Falls,8
+GEO-468,West,Greeley,2
+GEO-469,West,Gresham,5
+GEO-470,West,Helena,3
+GEO-471,West,Henderson,3
+GEO-472,West,Hesperia,4
+GEO-473,West,Hillsboro,4
+GEO-474,West,Huntington Beach,6
+GEO-475,West,Inglewood,16
+GEO-476,West,Kent,8
+GEO-477,West,La Mesa,2
+GEO-478,West,La Quinta,1
+GEO-479,West,Laguna Niguel,4
+GEO-480,West,Lake Elsinore,1
+GEO-481,West,Lake Forest,6
+GEO-482,West,Lakewood,8
+GEO-483,West,Lancaster,5
+GEO-484,West,Las Cruces,3
+GEO-485,West,Las Vegas,13
+GEO-486,West,Layton,1
+GEO-487,West,Lehi,2
+GEO-488,West,Lewiston,1
+GEO-489,West,Littleton,1
+GEO-490,West,Lodi,2
+GEO-491,West,Logan,5
+GEO-492,West,Long Beach,27
+GEO-493,West,Longmont,3
+GEO-494,West,Longview,3
+GEO-495,West,Los Angeles,747
+GEO-496,West,Louisville,24
+GEO-497,West,Loveland,4
+GEO-498,West,Manteca,3
+GEO-499,West,Marysville,2
+GEO-500,West,Medford,4
+GEO-501,West,Meridian,4
+GEO-502,West,Mesa,28
+GEO-503,West,Mission Viejo,5
+GEO-504,West,Missoula,1
+GEO-505,West,Modesto,3
+GEO-506,West,Montebello,1
+GEO-507,West,Moreno Valley,10
+GEO-508,West,Morgan Hill,4
+GEO-509,West,Murray,3
+GEO-510,West,Murrieta,1
+GEO-511,West,North Las Vegas,16
+GEO-512,West,Oakland,26
+GEO-513,West,Oceanside,8
+GEO-514,West,Olympia,5
+GEO-515,West,Ontario,1
+GEO-516,West,Orem,9
+GEO-517,West,Oxnard,9
+GEO-518,West,Parker,8
+GEO-519,West,Pasadena,25
+GEO-520,West,Pasco,6
+GEO-521,West,Peoria,16
+GEO-522,West,Phoenix,63
+GEO-523,West,Pico Rivera,1
+GEO-524,West,Pleasant Grove,7
+GEO-525,West,Pocatello,7
+GEO-526,West,Pomona,7
+GEO-527,West,Portland,24
+GEO-528,West,Provo,10
+GEO-529,West,Pueblo,8
+GEO-530,West,Rancho Cucamonga,4
+GEO-531,West,Redding,1
+GEO-532,West,Redlands,16
+GEO-533,West,Redmond,11
+GEO-534,West,Redondo Beach,8
+GEO-535,West,Redwood City,1
+GEO-536,West,Reno,4
+GEO-537,West,Renton,3
+GEO-538,West,Rio Rancho,2
+GEO-539,West,Riverside,14
+GEO-540,West,Roseville,14
+GEO-541,West,Sacramento,13
+GEO-542,West,Salem,27
+GEO-543,West,Salinas,8
+GEO-544,West,Salt Lake City,8
+GEO-545,West,San Bernardino,9
+GEO-546,West,San Clemente,2
+GEO-547,West,San Diego,170
+GEO-548,West,San Francisco,510
+GEO-549,West,San Gabriel,3
+GEO-550,West,San Jose,42
+GEO-551,West,San Luis Obispo,1
+GEO-552,West,San Mateo,1
+GEO-553,West,Santa Ana,14
+GEO-554,West,Santa Barbara,8
+GEO-555,West,Santa Clara,6
+GEO-556,West,Santa Fe,2
+GEO-557,West,Santa Maria,1
+GEO-558,West,Scottsdale,12
+GEO-559,West,Seattle,428
+GEO-560,West,Sierra Vista,3
+GEO-561,West,Sparks,3
+GEO-562,West,Spokane,7
+GEO-563,West,Springfield,38
+GEO-564,West,Stockton,6
+GEO-565,West,Sunnyvale,6
+GEO-566,West,Temecula,4
+GEO-567,West,Tempe,13
+GEO-568,West,Thornton,10
+GEO-569,West,Thousand Oaks,5
+GEO-570,West,Tigard,8
+GEO-571,West,Torrance,4
+GEO-572,West,Tucson,32
+GEO-573,West,Twin Falls,2
+GEO-574,West,Vacaville,1
+GEO-575,West,Vallejo,6
+GEO-576,West,Vancouver,5
+GEO-577,West,Visalia,4
+GEO-578,West,West Jordan,5
+GEO-579,West,Westminster,17
+GEO-580,West,Whittier,1
+GEO-581,West,Woodland,3
+GEO-582,West,Yucaipa,1
+GEO-583,West,Yuma,4
